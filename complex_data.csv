@@ -1,0 +1,6 @@
+product_name,description,price,quantity,tags
+"Premium Widget","A high-quality product with ""special"" features",99.99,50,"electronics,premium,featured"
+"Basic Widget","Simple, affordable option",29.99,200,"electronics,budget"
+"Deluxe Set","Complete package, includes: wrench, hammer, and screwdriver",149.99,30,"tools,deluxe,set"
+"Special Edition","Limited time offer! 
+Includes bonus items",199.99,10,"limited,special"

@@ -1,0 +1,8 @@
+name,age,department,salary,email,status
+John Doe,30,Engineering,75000,john.doe@company.com,active
+Jane Smith,28,Marketing,65000,jane.smith@company.com,active
+Bob Johnson,35,Engineering,80000,bob.johnson@company.com,active
+Alice Williams,25,Sales,60000,alice.williams@company.com,inactive
+Charlie Brown,32,Engineering,78000,charlie.brown@company.com,active
+Diana Prince,29,Marketing,67000,diana.prince@company.com,active
+Eve Davis,31,Sales,72000,eve.davis@company.com,active
